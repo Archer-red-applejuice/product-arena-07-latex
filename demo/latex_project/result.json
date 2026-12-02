@@ -1,0 +1,56 @@
+{
+  "case_id": "latex-demo-001",
+  "status": "ok",
+  "main_file": "main.tex",
+  "documentclass": "article",
+  "packages": ["graphicx", "amsmath", "booktabs"],
+  "files": ["main.tex", "refs.bib"],
+  "compile": {
+    "commands": ["latexmk -pdf -interaction=nonstopmode main.tex"],
+    "rounds": 2,
+    "errors": [],
+    "warnings": []
+  },
+  "reference_map": [
+    {
+      "label": "eq:loss",
+      "refs": [{"kind": "eqref", "name": "eq:loss", "file": "main.tex", "line": 24}],
+      "cites": [],
+      "bib": []
+    },
+    {
+      "label": "tab:acc",
+      "refs": [{"kind": "ref", "name": "tab:acc", "file": "main.tex", "line": 26}],
+      "cites": [],
+      "bib": []
+    },
+    {
+      "label": null,
+      "refs": [],
+      "cites": [{"kind": "cite", "keys": ["he2020"], "file": "main.tex", "line": 16}],
+      "bib": ["he2020", "chen2021"]
+    }
+  ],
+  "reproducibility": {
+    "tex_distro": "TeX Live 2024",
+    "packages": "amsmath, booktabs",
+    "commands": ["latexmk -pdf -interaction=nonstopmode main.tex"],
+    "rounds": 2
+  },
+  "gaps": [],
+  "verification": {
+    "files_total": 2,
+    "labels_total": 2,
+    "refs_total": 2,
+    "cites_total": 1,
+    "bib_entries_total": 2,
+    "undefined_refs": 0,
+    "undefined_cites": 0,
+    "unbalanced_environments": 0,
+    "compile_errors": 0,
+    "compile_warnings": 0,
+    "contract_total": 0,
+    "contract_covered": 0
+  },
+  "contract_check": []
+}

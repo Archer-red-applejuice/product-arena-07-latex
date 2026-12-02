@@ -1,0 +1,20 @@
+This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020)
+LaTeX2e <2020-02-02> patch level 5
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2020/04/10 v1.4m Standard LaTeX document class
+)
+! LaTeX Error: File `tikz.sty' not found.
+l.5 \usepackage
+              {tikz}
+! Undefined control sequence.
+l.9 The feature is \mthbf
+                        {x} and the tensor
+! Missing $ inserted.
+l.10 has shape 3 \times 3 \times 256 channels.
+LaTeX Warning: Citation `he2020' on page 1 undefined on input line 8.
+LaTeX Warning: There were undefined citations.
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+Overfull \hbox (15.3pt too wide) in paragraph at lines 9--10
+[1] (./broken_main.aux)
+No pages of output.
+Transcript written on broken_main.log.

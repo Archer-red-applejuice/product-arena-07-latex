@@ -1,0 +1,45 @@
+\documentclass{article}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{booktabs}
+
+\title{A Two-Column Parser}
+\author{Jane Doe}
+\date{2024}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We propose a parser that recovers reading order from two-column documents.
+\end{abstract}
+
+\section{Introduction}
+Document layout analysis is a long-standing task~\cite{he2020}.
+
+\section{Method}
+The F1 score is defined as
+\begin{equation}
+\label{eq:loss}
+F_1 = \frac{2PR}{P+R}
+\end{equation}
+
+We evaluate with the metric in Eq.~\eqref{eq:loss} and compare methods in Table~\ref{tab:acc}.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lcc}
+\toprule
+Method & Precision & Recall \\
+\midrule
+Baseline & 0.80 & 0.75 \\
+Ours & 0.93 & 0.91 \\
+\bottomrule
+\end{tabular}
+\caption{Detection accuracy.}
+\label{tab:acc}
+\end{table}
+
+\bibliographystyle{plain}
+\bibliography{refs}
+\end{document}

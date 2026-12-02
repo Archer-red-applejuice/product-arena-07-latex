@@ -1,0 +1,18 @@
+{
+  "note": "示意示例，非正式案例结果。展示 LaTeX 写作与编译 skill 的 scan 输出形态。",
+  "case_id": "example-not-a-real-case",
+  "main_file": "main.tex",
+  "documentclass": "article",
+  "packages": ["amsmath", "booktabs", "graphicx"],
+  "files": ["main.tex", "refs.bib"],
+  "labels": {"eq:loss": {"file": "main.tex", "line": 12}},
+  "refs": [{"kind": "eqref", "name": "eq:loss", "file": "main.tex", "line": 20}],
+  "cites": [{"kind": "cite", "keys": ["he2016"], "file": "main.tex", "line": 8}],
+  "bib_entries": ["he2016"],
+  "environments": {"equation": 0, "document": 0},
+  "reproducibility": {
+    "tex_distro": "TeX Live 2023", "packages": "amsmath 2.0 / booktabs 1.6",
+    "commands": ["latexmk -pdf -interaction=nonstopmode main.tex"], "rounds": 2
+  },
+  "gaps": []
+}
